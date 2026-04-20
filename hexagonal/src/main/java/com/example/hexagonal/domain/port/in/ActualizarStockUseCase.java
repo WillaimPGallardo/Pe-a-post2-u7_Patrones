@@ -1,5 +1,7 @@
 package com.example.hexagonal.domain.port.in;
 
-public class ActualizarStockUseCase {
-    
+import com.example.hexagonal.domain.model.Producto;
+
+public interface ActualizarStockUseCase {
+    Producto reducirStock(Long id, int cantidad);
 }

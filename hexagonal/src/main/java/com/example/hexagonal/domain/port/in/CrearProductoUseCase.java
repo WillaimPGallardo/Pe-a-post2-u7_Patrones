@@ -1,5 +1,7 @@
 package com.example.hexagonal.domain.port.in;
 
-public class CrearProductoUseCase {
-    
+import com.example.hexagonal.domain.model.Producto;
+
+public interface CrearProductoUseCase {
+    Producto crear(Producto producto);
 }
